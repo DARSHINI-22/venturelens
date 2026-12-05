@@ -1,0 +1,8 @@
+{
+  "name": "VentureLens",
+  "description": "AI-powered business survival and startup financial validation engine. Test before you invest.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
